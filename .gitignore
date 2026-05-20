@@ -1,0 +1,11 @@
+# Banco de dados local (gerado automaticamente)
+*.sqlite
+*.sqlite3
+db.sqlite
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Configurações do VS Code
+.vscode/
